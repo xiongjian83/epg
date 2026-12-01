@@ -17037,6 +17037,9 @@
 	<programme channel="咪咕综合体育" start="20261201130000 +0800" stop="20261201144000 +0800">
 		<title lang="zh">足球世界-26/27赛季 西甲 第13轮 巴塞罗那-比利亚雷亚尔</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261201144500 +0800" stop="20261201162500 +0800">
+		<title lang="zh">当燃CBA-26/27赛季常规赛第5轮 浙江浙商证券-辽宁本纲</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -56034,6 +56037,9 @@
 	<programme channel="newtv超级综艺" start="20261201132000 +0800" stop="20261201145900 +0800">
 		<title lang="zh">笑有新生</title>
 	</programme>
+	<programme channel="newtv超级综艺" start="20261201145900 +0800" stop="20261201155900 +0800">
+		<title lang="zh">跟着春晚游中国</title>
+	</programme>
 	<channel id="newtv超级体育">
 		<display-name lang="zh">NEWTV超级体育</display-name>
 	</channel>
@@ -56792,6 +56798,9 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261201140900 +0800" stop="20261201145000 +0800">
 		<title lang="zh">03_前夜</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261201145000 +0800" stop="20261201152000 +0800">
+		<title lang="zh">徽封贡酒好物推荐</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
