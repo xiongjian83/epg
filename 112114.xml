@@ -16782,6 +16782,9 @@
 	<programme channel="咪咕综合体育" start="20261208121000 +0800" stop="20261208125500 +0800">
 		<title lang="zh">英超精华-26/27赛季英超第12轮</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261208130000 +0800" stop="20261208144000 +0800">
+		<title lang="zh">英超赛场-26/27赛季 英超 第12轮 埃弗顿-利物浦</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -56028,6 +56031,12 @@
 	<programme channel="newtv超级体育" start="20261208120000 +0800" stop="20261208123500 +0800">
 		<title lang="zh">体坛快讯</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261208123500 +0800" stop="20261208125800 +0800">
+		<title lang="zh">艺术里的奥林匹克</title>
+	</programme>
+	<programme channel="newtv超级体育" start="20261208125800 +0800" stop="20261208143200 +0800">
+		<title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 1</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -56111,6 +56120,9 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261208120900 +0800" stop="20261208125500 +0800">
 		<title lang="zh">33_问心</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261208125500 +0800" stop="20261208134100 +0800">
+		<title lang="zh">10_主角</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
@@ -56717,6 +56729,9 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261208121500 +0800" stop="20261208130100 +0800">
 		<title lang="zh">31_特别行动</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261208130100 +0800" stop="20261208134600 +0800">
+		<title lang="zh">32_特别行动</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
