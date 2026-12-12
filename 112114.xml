@@ -56343,6 +56343,9 @@
 	<programme channel="newtv超级电影" start="20261212144300 +0800" stop="20261212155300 +0800">
 		<title lang="zh">新封神之二郎神</title>
 	</programme>
+	<programme channel="newtv超级电影" start="20261212155300 +0800" stop="20261212165600 +0800">
+		<title lang="zh">特勤精英之逃出生天</title>
+	</programme>
 	<channel id="newtv超级电视剧">
 		<display-name lang="zh">NEWTV超级电视剧</display-name>
 	</channel>
@@ -56411,6 +56414,9 @@
 	</programme>
 	<programme channel="newtv超级电视剧" start="20261212152100 +0800" stop="20261212160800 +0800">
 		<title lang="zh">29_主角</title>
+	</programme>
+	<programme channel="newtv超级电视剧" start="20261212160800 +0800" stop="20261212165300 +0800">
+		<title lang="zh">25_米良与麦青</title>
 	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
