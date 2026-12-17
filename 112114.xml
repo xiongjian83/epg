@@ -47982,6 +47982,9 @@
 	<programme channel="newtv超级电视剧" start="20261218032300 +0800" stop="20261218040900 +0800">
 		<title lang="zh">16_铁道风云</title>
 	</programme>
+	<programme channel="newtv超级电视剧" start="20261218040900 +0800" stop="20261218045400 +0800">
+		<title lang="zh">38_辣妈正传</title>
+	</programme>
 	<channel id="newtv精品大剧">
 		<display-name lang="zh">NEWTV精品大剧</display-name>
 	</channel>
@@ -48548,6 +48551,9 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261218032900 +0800" stop="20261218041400 +0800">
 		<title lang="zh">11_画眉</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261218041400 +0800" stop="20261218044400 +0800">
+		<title lang="zh">珍膳私享特膳粉第十期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
