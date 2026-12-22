@@ -15291,6 +15291,9 @@
 	<programme channel="咪咕综合体育" start="20261223044500 +0800" stop="20261223051000 +0800">
 		<title lang="zh">频道宣传</title>
 	</programme>
+	<programme channel="咪咕综合体育" start="20261223051000 +0800" stop="20261223065000 +0800">
+		<title lang="zh">中超来噜-2026赛季中超 第6轮 浙江俱乐部绿城-北京国安</title>
+	</programme>
 	<channel id="咪咕足球">
 		<display-name lang="zh">咪咕足球</display-name>
 	</channel>
@@ -46908,6 +46911,9 @@
 	<programme channel="newtv超级体育" start="20261223040000 +0800" stop="20261223053000 +0800">
 		<title lang="zh">实况录像-2026年世界田联钻石联赛 伦敦站</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20261223053000 +0800" stop="20261223060000 +0800">
+		<title lang="zh">实况录像-2026年射箭世界杯 中国站 2</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -47522,6 +47528,9 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20261223044900 +0800" stop="20261223051900 +0800">
 		<title lang="zh">珍膳私享特膳粉11期</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20261223051900 +0800" stop="20261223060400 +0800">
+		<title lang="zh">09_无间（4K）</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
