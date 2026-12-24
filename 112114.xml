@@ -48288,6 +48288,9 @@
 	<programme channel="newtv金牌综艺" start="20261225042700 +0800" stop="20261225045700 +0800">
 		<title lang="zh">珍膳私享特膳粉11期</title>
 	</programme>
+	<programme channel="newtv金牌综艺" start="20261225045700 +0800" stop="20261225054200 +0800">
+		<title lang="zh">09_风声</title>
+	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
 	</channel>
