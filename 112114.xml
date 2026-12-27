@@ -21117,6 +21117,9 @@
 	<programme channel="newtv金牌综艺" start="20261228040300 +0800" stop="20261228044800 +0800">
 		<title lang="zh">23_风声</title>
 	</programme>
+	<programme channel="newtv金牌综艺" start="20261228045000 +0800" stop="20261228052000 +0800">
+		<title lang="zh">珍膳私享特膳粉12期</title>
+	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
 	</channel>
