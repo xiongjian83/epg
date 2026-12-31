@@ -43452,6 +43452,9 @@
 	<programme channel="newtv超级体育" start="20270101053000 +0800" stop="20270101060000 +0800">
 		<title lang="zh">实况录像-2026年射箭世界杯 中国站 1</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20270101060000 +0800" stop="20270101063000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第11轮集锦</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
