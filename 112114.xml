@@ -47805,6 +47805,9 @@
 	<programme channel="newtv超级体育" start="20270102053000 +0800" stop="20270102060000 +0800">
 		<title lang="zh">实况录像-2026年射箭世界杯 中国站 2</title>
 	</programme>
+	<programme channel="newtv超级体育" start="20270102060000 +0800" stop="20270102063000 +0800">
+		<title lang="zh">2026/2027英格兰足球超级联赛-第12轮集锦</title>
+	</programme>
 	<channel id="newtv超级电影">
 		<display-name lang="zh">NEWTV超级电影</display-name>
 	</channel>
@@ -48422,6 +48425,9 @@
 	</programme>
 	<programme channel="newtv金牌综艺" start="20270102051100 +0800" stop="20270102055600 +0800">
 		<title lang="zh">11_天堑1949</title>
+	</programme>
+	<programme channel="newtv金牌综艺" start="20270102055900 +0800" stop="20270102062900 +0800">
+		<title lang="zh">珍膳私享特膳粉14期</title>
 	</programme>
 	<channel id="newtv精品体育">
 		<display-name lang="zh">NEWTV精品体育</display-name>
